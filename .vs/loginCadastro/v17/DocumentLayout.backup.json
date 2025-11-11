@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|c:\\users\\alinn\\source\\repos\\logincadastro\\logincadastro\\forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\forms\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\forms\\frmclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmclientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\dao\\clientedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\dao\\clientedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\forms\\frmmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\codigos\\criptografia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\codigos\\criptografia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\dao\\conexaobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\dao\\conexaobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\forms\\frmmenu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\forms\\frmmenu.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\dao\\administradordao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\dao\\administradordao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\logincadastro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E61FC8F-2F5F-4E48-A728-6E8A8C53C998}|loginCadastro\\loginCadastro.csproj|solutionrelative:logincadastro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmClientes.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmClientes.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmClientes.cs",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmClientes.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T22:42:58.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmLogin.cs",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmLogin.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAADIBAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:46:04.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmMenu.cs",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmMenu.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAIA6wFsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:23:10.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmLogin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmLogin.Designer.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmLogin.Designer.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmLogin.Designer.cs",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmLogin.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:56:19.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmMenu.cs [Design]",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:10:28.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmClientes.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmClientes.Designer.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmClientes.Designer.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmClientes.Designer.cs",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmClientes.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T22:47:28.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmClientes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmClientes.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmClientes.cs [Design]",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmClientes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T22:47:57.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClienteDAO.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\DAO\\ClienteDAO.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\DAO\\ClienteDAO.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\DAO\\ClienteDAO.cs",
+              "RelativeToolTip": "loginCadastro\\DAO\\ClienteDAO.cs",
+              "ViewState": "AgIAAB4BAAAAAAAAAAAcwDABAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:03:30.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmMenu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmMenu.Designer.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmMenu.Designer.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmMenu.Designer.cs",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmMenu.Designer.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAwwLsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:06:35.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Criptografia.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Codigos\\Criptografia.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Codigos\\Criptografia.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Codigos\\Criptografia.cs",
+              "RelativeToolTip": "loginCadastro\\Codigos\\Criptografia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:03:13.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConexaoBD.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\DAO\\ConexaoBD.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\DAO\\ConexaoBD.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\DAO\\ConexaoBD.cs",
+              "RelativeToolTip": "loginCadastro\\DAO\\ConexaoBD.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:54:46.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmLogin.cs [Design]",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T21:24:03.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmMenu.resx",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmMenu.resx",
+              "RelativeDocumentMoniker": "loginCadastro\\Forms\\FrmMenu.resx",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Forms\\FrmMenu.resx",
+              "RelativeToolTip": "loginCadastro\\Forms\\FrmMenu.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-24T19:58:12.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Models\\Cliente.cs",
+              "RelativeToolTip": "loginCadastro\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:04:48.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdministradorDAO.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\DAO\\AdministradorDAO.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\DAO\\AdministradorDAO.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\DAO\\AdministradorDAO.cs",
+              "RelativeToolTip": "loginCadastro\\DAO\\AdministradorDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:03:29.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Program.cs",
+              "RelativeDocumentMoniker": "loginCadastro\\Program.cs",
+              "ToolTip": "C:\\Users\\alinn\\Source\\Repos\\loginCadastro\\loginCadastro\\Program.cs",
+              "RelativeToolTip": "loginCadastro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:15:45.06Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
